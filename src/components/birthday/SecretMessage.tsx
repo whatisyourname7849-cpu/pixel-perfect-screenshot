@@ -57,7 +57,7 @@ export function SecretMessage() {
 
   return (
     <section id="secret" className="relative mx-auto max-w-3xl px-5 py-24 md:py-36">
-      <SectionHeading index="07" label="> ENCRYPTED MESSAGE DETECTED" />
+      <SectionHeading index="04" label="> ENCRYPTED MESSAGE DETECTED" />
       <Reveal>
         <div
           className={cn(

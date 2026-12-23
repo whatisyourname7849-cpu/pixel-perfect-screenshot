@@ -19,7 +19,7 @@ export const bootLines = [
 
 export const hero = {
   label: "SYSTEM ERROR: BIRTHDAY.EXE",
-  headline: "THE WORLD WAS NOT READY FOR YOUR EXISTENCE.",
+  headline: "HAPPY BIRTHDAY",
   tagline: "Another year unlocked. Same madness. More memories.",
   status: "STATUS: LEGENDARY HUMAN DETECTED",
 };
@@ -34,7 +34,7 @@ export const diagnostics = [
   },
   {
     id: "02",
-    title: "LOYALTY LEVEL",
+    title: "TRUST LEVEL",
     status: "MAXIMUM",
     description: "Rare human. Impossible to replace.",
     level: 100,
@@ -69,93 +69,25 @@ export type Photo = {
 /** Add more photos by adding entries to this list. */
 export const photos: Photo[] = [
   {
-    src: "/images/memory-01.jpg",
+    src: "/images/memory-01.png",
     label: "MEMORY_001",
     tag: "CLASSIFIED",
     caption: "The day everything got out of hand.",
     ratio: "4 / 5",
   },
   {
-    src: "/images/memory-02.jpg",
+    src: "/images/memory2.png?v=2",
     label: "MEMORY_002",
     tag: "ARCHIVE_RECOVERED",
     caption: "Nobody remembers who started it.",
     ratio: "4 / 3",
   },
   {
-    src: "/images/memory-03.jpg",
+    src: "/images/memory-03.jpeg",
     label: "MEMORY_003",
     tag: "FILE_CORRUPTED",
     caption: "Evidence that we were never normal.",
     ratio: "1 / 1",
-  },
-];
-
-export type Gif = { src: string; title: string; caption: string };
-
-export const gifs: Gif[] = [
-  {
-    src: "/gifs/moment-01.gif",
-    title: "MOMENT_01",
-    caption: "On loop forever. As it should be.",
-  },
-  {
-    src: "/gifs/moment-02.gif",
-    title: "MOMENT_02",
-    caption: "Still funny. Every single time.",
-  },
-];
-
-export type Video = { src: string; title: string; caption: string; poster?: string };
-
-/** MP4 and WebM both work. */
-export const videos: Video[] = [
-  {
-    src: "/videos/memory-01.mp4",
-    title: "TAPE_01 — THE BEGINNING",
-    caption: "Where the madness was first recorded.",
-  },
-  {
-    src: "/videos/memory-02.mp4",
-    title: "TAPE_02 — NO CONTEXT",
-    caption: "Do not ask. Just watch.",
-  },
-  {
-    src: "/videos/memory-03.mp4",
-    title: "TAPE_03 — THE GOOD DAYS",
-    caption: "Proof that the best days were unplanned.",
-  },
-];
-
-export type CorruptedFile = {
-  id: string;
-  title: string;
-  description: string;
-  message: string;
-  photo?: string;
-};
-
-export const corruptedFiles: CorruptedFile[] = [
-  {
-    id: "001",
-    title: "THE CHAOS",
-    description: "Some moments are too crazy to explain.",
-    message:
-      "Every bad idea I ever had, you made worse — and somehow that made them the best stories we own.",
-  },
-  {
-    id: "002",
-    title: "THE UNFORGETTABLE",
-    description: "Some memories never get deleted.",
-    message:
-      "The late nights, the stupid jokes, the plans that never worked. I would not trade a single one of them.",
-  },
-  {
-    id: "003",
-    title: "THE BROTHERHOOD",
-    description: "Not everyone becomes family. Some friendships just do.",
-    message:
-      "You showed up when it mattered and stayed when it was hard. That is not friendship anymore. That is family.",
   },
 ];
 
@@ -172,7 +104,6 @@ export function isPasswordCorrect(input: string): boolean {
 
 export const finale = {
   warning: "SYSTEM WARNING: TODAY IS NOT AN ORDINARY DAY.",
-  headline: "THE WORLD GOT LUCKY THE DAY YOU WERE BORN.",
   button: "[ EXECUTE BIRTHDAY PROTOCOL ]",
   message: "Happy Birthday, Brother. Stay crazy. Stay legendary. And never change.",
   status: "SYSTEM STATUS: FRIENDSHIP PERMANENTLY ACTIVE.",

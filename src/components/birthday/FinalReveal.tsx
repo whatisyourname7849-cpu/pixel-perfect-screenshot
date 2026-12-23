@@ -11,7 +11,6 @@ export function FinalReveal() {
   const inView = useInView(ref, { once: true, margin: "0px 0px -30% 0px" });
   const [executed, setExecuted] = useState(false);
   const [fire, setFire] = useState(0);
-  const words = finale.headline.split(" ");
 
   const execute = () => {
     setFire((f) => f + 1);
@@ -48,35 +47,12 @@ export function FinalReveal() {
           {finale.warning}
         </motion.p>
 
-        <h2
-          className="glitch font-display text-3xl leading-tight font-black text-balance text-glow sm:text-5xl md:text-6xl"
-          data-text={finale.headline}
-          aria-label={finale.headline}
-        >
-          {words.map((word, i) => (
-            <motion.span
-              key={i}
-              aria-hidden
-              className="mr-[0.3em] inline-block"
-              initial={{ opacity: 0, y: 40, filter: "blur(14px)" }}
-              animate={
-                inView || fire > 0
-                  ? { opacity: 1, y: 0, filter: "blur(0px)" }
-                  : { opacity: 0, y: 40, filter: "blur(14px)" }
-              }
-              transition={{ duration: 0.8, delay: fire > 0 ? 0 : 1 + i * 0.22 }}
-            >
-              {word}
-            </motion.span>
-          ))}
-        </h2>
-
         <div className="mt-14 flex min-h-56 flex-col items-center justify-start">
           {!executed ? (
             <motion.div
               initial={{ opacity: 0, scale: 0.8 }}
               animate={inView || fire > 0 ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
-              transition={{ duration: 0.8, delay: fire > 0 ? 0 : 1 + words.length * 0.22 + 0.4 }}
+              transition={{ duration: 0.8, delay: fire > 0 ? 0 : 1.4 }}
             >
               <MagneticButton onClick={execute} disabled={fire > 0}>
                 {finale.button}

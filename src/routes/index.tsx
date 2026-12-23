@@ -4,16 +4,13 @@ import { useState } from "react";
 
 import { BackgroundEffects } from "@/components/birthday/BackgroundEffects";
 import { BootScreen } from "@/components/birthday/BootScreen";
-import { CorruptedFiles } from "@/components/birthday/CorruptedFiles";
 import { Diagnostics } from "@/components/birthday/Diagnostics";
 import { FinalReveal } from "@/components/birthday/FinalReveal";
 import { FriendshipTerminal } from "@/components/birthday/FriendshipTerminal";
-import { GifMemories } from "@/components/birthday/GifMemories";
 import { Hero } from "@/components/birthday/Hero";
 import { MemoryGallery } from "@/components/birthday/MemoryGallery";
 import { SecretMessage } from "@/components/birthday/SecretMessage";
 import { SectionNav } from "@/components/birthday/SectionNav";
-import { VideoArchive } from "@/components/birthday/VideoArchive";
 
 const title = "SYSTEM ERROR — BIRTHDAY.EXE";
 const description =
@@ -55,9 +52,6 @@ function Index() {
             <Diagnostics />
             <FriendshipTerminal />
             <MemoryGallery />
-            <GifMemories />
-            <VideoArchive />
-            <CorruptedFiles />
             <SecretMessage />
             <FinalReveal />
           </motion.main>

@@ -7,9 +7,6 @@ const SECTIONS = [
   { id: "diagnostics", label: "Diagnostics" },
   { id: "terminal", label: "Friendship terminal" },
   { id: "photos", label: "Photo archive" },
-  { id: "gifs", label: "Moving memories" },
-  { id: "videos", label: "Video archive" },
-  { id: "files", label: "Corrupted files" },
   { id: "secret", label: "Secret message" },
   { id: "final", label: "System override" },
 ];
